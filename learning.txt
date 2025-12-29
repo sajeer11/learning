@@ -1,0 +1,56 @@
+inage generater:polinations ai
+you can generate anything with this tools 
+
+task :
+
+contatc form do with client and server site both validation 
+Auth JS
+Middleware
+Module CSS
+SEO
+META Tags
+robot.tsx
+sitemap.tsx
+json ld
+
+admin@gmail.com
+123
+
+<img 
+  src="https://image.pollinations.ai/prompt/beautiful%20sunset%20over%20mountains" 
+  alt="AI generated image"
+/>
+
+Email: admin@example.com
+Password: admin123
+
+react hooks 
+
+use memo 
+use call back 
+use refrence 
+useref react use like in  javacript we use documentgetelemenid ()
+ normal for every desktop :
+max-w-7xl
+figma link :
+https://www.figma.com/design/sOs2TzBuTkekRDSLXpja2z/ALKHIDMAT--Project-Final-File-?node-id=40003208-4345&t=ByIVvf25mIjeqFah-0
+
+
+
+shadecn for getting build components also we have shadecn studio for multiple options
+validation :zod 
+use context hook 
+
+RafC SHORT FORM TO CREATE FUNCTION 
+debouncing topic
+next js topic :
+
+
+optimaztion
+child components
+propes driling 
+maxmind geolite2
+
+
+
+
